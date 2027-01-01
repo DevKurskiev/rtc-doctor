@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>RTC Doctor · WebRTC diagnostics</title>
+    <link rel="icon" href="./mark.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong><img src="./mark.svg" width="36" height="36" alt="" />RTC Doctor</strong>
+        <a
+          href="https://github.com/DevKurskiev/rtc-doctor#readme"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><span data-icon="book"></span>Docs</a
+        >
+        <button
+          id="theme"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+          title="Toggle dark mode"
+        >
+          <span data-icon="moon"></span>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <svg id="wave" aria-hidden="true" viewBox="0 0 500 180" preserveAspectRatio="none"></svg>
+        <h1>WebRTC diagnostics</h1>
+        <p id="summary" aria-live="polite">
+          Test connectivity and media quality from this browser.
+        </p>
+        <div class="actions">
+          <button class="primary" id="start">
+            <span data-icon="play"></span><span id="action">Run diagnostics</span>
+          </button>
+          <button id="settings"><span data-icon="settings"></span>Settings</button>
+        </div>
+      </section>
+      <div class="strip">
+        <span><span data-icon="globe"></span><b id="host"></b></span>
+        <span><span data-icon="route"></span><b id="mode"></b></span>
+        <span><span data-icon="clock"></span><b id="duration"></b></span>
+      </div>
+      <section class="results">
+        <div class="heading">
+          <h2>Diagnostic checks</h2>
+          <button id="export" disabled><span data-icon="download"></span>Export report</button>
+        </div>
+        <div id="checks"></div>
+      </section>
+      <footer>
+        <span data-icon="shield"></span>
+        <p>
+          Synthetic audio and video only. No camera or microphone access.<br />Default checks
+          contact example.com, Google Public DNS and Google STUN.
+          <button id="privacy">Details</button>
+        </p>
+      </footer>
+    </main>
+    <dialog id="options" aria-labelledby="configTitle">
+      <form id="config" autocomplete="off">
+        <div class="heading">
+          <h2 id="configTitle">Test settings</h2>
+          <button type="button" class="close" aria-label="Close settings">
+            <span data-icon="x"></span>
+          </button>
+        </div>
+        <label>HTTPS and DNS hostname<input name="target" required spellcheck="false" /></label>
+        <label>STUN URI<input name="stun" required spellcheck="false" /></label>
+        <label
+          >TURN URI (optional)<input
+            name="turn"
+            placeholder="turn:turn.example.org:3478"
+            spellcheck="false"
+        /></label>
+        <div class="fields">
+          <label>TURN username<input name="username" spellcheck="false" /></label>
+          <label
+            >TURN password<input name="credential" type="password" autocomplete="new-password"
+          /></label>
+        </div>
+        <p>
+          Use temporary credentials. These stay in memory for this tab and are excluded from
+          reports.
+        </p>
+        <label class="toggle"><input name="relay" type="checkbox" />Force media through TURN</label>
+        <label
+          >Media duration in seconds<input name="seconds" type="number" min="3" max="30" required
+        /></label>
+        <p id="problem" role="alert"></p>
+        <div class="actions">
+          <button type="button" id="defaults">Reset defaults</button
+          ><button class="primary">Save settings</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="download" aria-labelledby="reportTitle">
+      <div class="heading">
+        <h2 id="reportTitle">Export report</h2>
+        <button class="close" aria-label="Close report"><span data-icon="x"></span></button>
+      </div>
+      <pre id="preview"></pre>
+      <div class="actions">
+        <button id="copy">Copy text</button><button id="json" class="primary">Download JSON</button>
+      </div>
+    </dialog>
+    <dialog id="info" aria-labelledby="privacyTitle">
+      <div class="heading">
+        <h2 id="privacyTitle">Where data goes</h2>
+        <button class="close" aria-label="Close details"><span data-icon="x"></span></button>
+      </div>
+      <p>
+        This tab sends the configured hostname to Google Public DNS and requests its root page over
+        HTTPS. Use the CLI for private DNS names.
+      </p>
+      <p>
+        STUN and TURN servers can see your network address. A configured TURN server receives an
+        allocation request. In relay-only mode it also relays encrypted synthetic media.
+      </p>
+      <p>
+        Both peers run on this device. Local mode tests the browser media pipeline. It cannot
+        predict the quality of a remote call.
+      </p>
+      <p>
+        RTC Doctor keeps the latest results in memory until you change settings, reload or run
+        again.
+      </p>
+    </dialog>
+  </body>
+</html>

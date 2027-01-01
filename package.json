@@ -1,0 +1,44 @@
+{
+  "name": "rtc-doctor",
+  "version": "0.1.0",
+  "description": "Diagnose WebRTC connectivity and media quality in a browser or terminal",
+  "license": "MIT",
+  "repository": "github:DevKurskiev/rtc-doctor",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "rtc-doctor": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && node scripts/serve.mjs",
+    "cli": "node dist/cli.js",
+    "test": "tsx --test tests/*.test.ts",
+    "test:browser": "npm run build && node scripts/smoke.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write ."
+  },
+  "prettier": {
+    "singleQuote": true,
+    "printWidth": 100
+  },
+  "dependencies": {
+    "playwright": "^1.56.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.15.0",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.0"
+  }
+}

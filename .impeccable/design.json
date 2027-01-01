@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-01T19:06:34.301Z",
+  "title": "Design System: RTC Doctor",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f6f8f9",
+        "tonalRamp": [
+          "oklch(15% 0.0006 228.8)",
+          "oklch(26% 0.0014 228.8)",
+          "oklch(38% 0.0021 228.8)",
+          "oklch(49% 0.0025 228.8)",
+          "oklch(61% 0.0024 228.8)",
+          "oklch(72% 0.0020 228.8)",
+          "oklch(84% 0.0014 228.8)",
+          "oklch(95% 0.0005 228.8)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#172a2c",
+        "tonalRamp": [
+          "oklch(15% 0.0063 204.3)",
+          "oklch(26% 0.0138 204.3)",
+          "oklch(38% 0.0213 204.3)",
+          "oklch(49% 0.0251 204.3)",
+          "oklch(61% 0.0238 204.3)",
+          "oklch(72% 0.0200 204.3)",
+          "oklch(84% 0.0138 204.3)",
+          "oklch(95% 0.0050 204.3)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft",
+        "canonical": "#516567",
+        "tonalRamp": [
+          "oklch(15% 0.0061 203.9)",
+          "oklch(26% 0.0134 203.9)",
+          "oklch(38% 0.0206 203.9)",
+          "oklch(49% 0.0243 203.9)",
+          "oklch(61% 0.0231 203.9)",
+          "oklch(72% 0.0194 203.9)",
+          "oklch(84% 0.0134 203.9)",
+          "oklch(95% 0.0049 203.9)"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Edge",
+        "canonical": "#dce4e5",
+        "tonalRamp": [
+          "oklch(15% 0.0022 205.9)",
+          "oklch(26% 0.0048 205.9)",
+          "oklch(38% 0.0074 205.9)",
+          "oklch(49% 0.0087 205.9)",
+          "oklch(61% 0.0083 205.9)",
+          "oklch(72% 0.0070 205.9)",
+          "oklch(84% 0.0048 205.9)",
+          "oklch(95% 0.0017 205.9)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "canonical": "#087662",
+        "tonalRamp": [
+          "oklch(15% 0.0234 175.1)",
+          "oklch(26% 0.0514 175.1)",
+          "oklch(38% 0.0794 175.1)",
+          "oklch(49% 0.0934 175.1)",
+          "oklch(61% 0.0888 175.1)",
+          "oklch(72% 0.0747 175.1)",
+          "oklch(84% 0.0514 175.1)",
+          "oklch(95% 0.0187 175.1)"
+        ]
+      },
+      "tint": {
+        "role": "primary",
+        "displayName": "Tint",
+        "canonical": "#e5f6ef",
+        "tonalRamp": [
+          "oklch(15% 0.0050 169.3)",
+          "oklch(26% 0.0111 169.3)",
+          "oklch(38% 0.0171 169.3)",
+          "oklch(49% 0.0201 169.3)",
+          "oklch(61% 0.0191 169.3)",
+          "oklch(72% 0.0161 169.3)",
+          "oklch(84% 0.0111 169.3)",
+          "oklch(95% 0.0040 169.3)"
+        ]
+      },
+      "fail": {
+        "role": "semantic",
+        "displayName": "Fail",
+        "canonical": "#ad343b",
+        "tonalRamp": [
+          "oklch(15% 0.0392 21.6)",
+          "oklch(26% 0.0862 21.6)",
+          "oklch(38% 0.1332 21.6)",
+          "oklch(49% 0.1567 21.6)",
+          "oklch(61% 0.1489 21.6)",
+          "oklch(72% 0.1254 21.6)",
+          "oklch(84% 0.0862 21.6)",
+          "oklch(95% 0.0313 21.6)"
+        ]
+      },
+      "warn": {
+        "role": "semantic",
+        "displayName": "Warn",
+        "canonical": "#946009",
+        "tonalRamp": [
+          "oklch(15% 0.0279 71.6)",
+          "oklch(26% 0.0613 71.6)",
+          "oklch(38% 0.0947 71.6)",
+          "oklch(49% 0.1114 71.6)",
+          "oklch(61% 0.1059 71.6)",
+          "oklch(72% 0.0892 71.6)",
+          "oklch(84% 0.0613 71.6)",
+          "oklch(95% 0.0223 71.6)"
+        ]
+      },
+      "wave": {
+        "role": "primary",
+        "displayName": "Wave",
+        "canonical": "#109d84",
+        "tonalRamp": [
+          "oklch(15% 0.0285 175.7)",
+          "oklch(26% 0.0628 175.7)",
+          "oklch(38% 0.0970 175.7)",
+          "oklch(49% 0.1141 175.7)",
+          "oklch(61% 0.1084 175.7)",
+          "oklch(72% 0.0913 175.7)",
+          "oklch(84% 0.0628 175.7)",
+          "oklch(95% 0.0228 175.7)"
+        ]
+      },
+      "primary-hover": {
+        "role": "primary",
+        "displayName": "Primary Hover",
+        "canonical": "#055b4b",
+        "tonalRamp": [
+          "oklch(15% 0.0194 175.0)",
+          "oklch(26% 0.0428 175.0)",
+          "oklch(38% 0.0661 175.0)",
+          "oklch(49% 0.0778 175.0)",
+          "oklch(61% 0.0739 175.0)",
+          "oklch(72% 0.0622 175.0)",
+          "oklch(84% 0.0428 175.0)",
+          "oklch(95% 0.0156 175.0)"
+        ]
+      }
+    },
+    "dark": {
+      "paper": "#102023",
+      "panel": "#172c30",
+      "ink": "#edf8f7",
+      "soft": "#abc4c3",
+      "edge": "#344b4d",
+      "tint": "#204441",
+      "accent": "#69e0c3",
+      "fail": "#ff9e9d",
+      "warn": "#f9c571",
+      "wave": "#55c7a6"
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Checks and controls."
+      },
+      "state": {
+        "displayName": "Status",
+        "purpose": "Result labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "travel",
+        "value": "2s linear infinite",
+        "purpose": "Move the waveform during tests when motion is allowed."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-description",
+        "value": "850px"
+      },
+      {
+        "name": "phone",
+        "value": "620px"
+      },
+      {
+        "name": "wrap-actions",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Run diagnostics",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Start a run from the top of the sheet.",
+      "html": "<button type=\"button\" class=\"ds-primary\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M6 4v16l13-8Z\"/></svg>Run diagnostics</button>",
+      "css": ".ds-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:550 15px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;border:1px solid transparent;background:#087662;color:white;border-radius:9px;cursor:pointer;padding:0 16px;min-height:42px} .ds-primary svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none} .ds-primary svg{width:16px;fill:currentColor} .ds-primary:hover:enabled,.ds-primary:active:enabled{background:#055b4b} .ds-primary:focus-visible{outline:3px solid #087662;outline-offset:3px} .ds-primary:disabled{opacity:.55;cursor:default}"
+    },
+    {
+      "name": "Settings",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Open the test configuration.",
+      "html": "<button type=\"button\" class=\"ds-secondary\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M3 7h3m5 0h10M3 17h10m5 0h3M11 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0m7 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 1 1 5 0\"/></svg>Settings</button>",
+      "css": ".ds-secondary{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:550 15px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;border:1px solid #dce4e5;background:#fff;color:#172a2c;border-radius:9px;cursor:pointer;padding:0 16px;min-height:42px} .ds-secondary svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}  .ds-secondary:hover:enabled,.ds-secondary:active:enabled{background:#f6f8f9} .ds-secondary:focus-visible{outline:3px solid #087662;outline-offset:3px} .ds-secondary:disabled{opacity:.55;cursor:default}"
+    },
+    {
+      "name": "Theme",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Toggle dark mode from the header.",
+      "html": "<button type=\"button\" class=\"ds-icon\" aria-label=\"Toggle dark mode\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z\"/></svg></button>",
+      "css": ".ds-icon{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:550 15px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;border:1px solid #dce4e5;background:#fff;color:#172a2c;border-radius:9px;cursor:pointer;width:38px;min-height:38px;padding:0} .ds-icon svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}  .ds-icon:hover:enabled,.ds-icon:active:enabled{background:#f6f8f9} .ds-icon:focus-visible{outline:3px solid #087662;outline-offset:3px} .ds-icon:disabled{opacity:.55;cursor:default}"
+    },
+    {
+      "name": "Hostname",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Display the configured target inside settings.",
+      "html": "<label class=\"ds-field\">HTTPS and DNS hostname<input required value=\"example.com\" spellcheck=\"false\"></label>",
+      "css": ".ds-field{display:block;color:#172a2c;font:550 14px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif} .ds-field input{display:block;box-sizing:border-box;width:100%;margin-top:5px;border:1px solid #dce4e5;border-radius:7px;padding:9px;color:inherit;background:#f6f8f9;font:inherit;font-weight:400;caret-color:#087662} .ds-field input:focus-visible{outline:3px solid #087662;outline-offset:3px}"
+    },
+    {
+      "name": "Diagnostic check",
+      "kind": "custom",
+      "refersTo": "check",
+      "description": "Expand a failed check to see advice.",
+      "html": "<details class=\"ds-row\"><summary><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M12 11a1 1 0 1 0 .1 0M8 8q-4 4 0 8M16 8q4 4 0 8M5 5q-7 7 0 14M19 5q7 7 0 14\"/></svg><strong>STUN discovery</strong><span class=\"ds-status\">Failed</span><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M6 9l6 6 6-6\"/></svg><span class=\"ds-detail\">No server-reflexive candidate.</span></summary><p>Verify the STUN hostname and UDP access.</p></details>",
+      "css": ".ds-row{background:#fff;font:15px/1.5 -apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#172a2c;border-top:1px solid #dce4e5} .ds-row summary{cursor:pointer;display:grid;grid-template-columns:21px 1fr auto 18px;gap:4px 12px;align-items:center;list-style:none;padding:14px 18px} .ds-row summary:hover,.ds-row summary:active{background:#f6f8f9} .ds-row summary:focus-visible{outline:3px solid #087662;outline-offset:-4px} .ds-row svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none} .ds-row svg:first-child{color:#087662;width:21px;height:21px} .ds-row[open] svg:last-of-type{transform:rotate(180deg)} .ds-detail,.ds-row p{grid-column:2/-1;color:#516567;font-size:14px} .ds-row p{margin:0;padding:0 18px 15px 51px} .ds-status{display:flex;align-items:center;gap:7px;color:#ad343b;font-weight:550;font-size:13px} .ds-status:before{content:'';height:8px;width:8px;border-radius:50%;background:currentColor}"
+    },
+    {
+      "name": "Measurement",
+      "kind": "chip",
+      "refersTo": "metric",
+      "description": "Show raw values inside an expanded row.",
+      "html": "<code class=\"ds-metric\">jitterMs = 2</code>",
+      "css": ".ds-metric{display:inline-block;background:#f6f8f9;color:#172a2c;padding:4px 8px;border-radius:4px;margin:0 8px 8px 0;font:14px/1.5 monospace}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The developer’s test sheet",
+    "overview": "Put the controls and a short summary above a single list of checks. Developers can scan the status column, open a row and read the next step beside the evidence.\n\nThe teal waveform identifies the tool. Its motion signals a running test. The summary and rows carry the measurements.",
+    "keyCharacteristics": [
+      "Stable positions for actions and status labels",
+      "One expandable row per check",
+      "A quiet background with thin separators"
+    ],
+    "rules": [],
+    "dos": [
+      "Do pair each status dot with a written label.",
+      "Do keep the 3px focus outline visible inside clipped rows."
+    ],
+    "donts": [
+      "Don't animate the waveform when reduced motion is requested.",
+      "Don't give skipped checks the green Passed treatment."
+    ]
+  }
+}
