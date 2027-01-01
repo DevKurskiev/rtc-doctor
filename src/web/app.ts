@@ -1,4 +1,5 @@
 import { drawWave, icon } from './art';
+import { setupComparison } from './comparison';
 import {
   defaults,
   names,
@@ -93,6 +94,8 @@ function render(id: Id, result?: Result, fallback: 'idle' | 'running' | 'stopped
 const start = get<HTMLButtonElement>('start');
 const settings = get<HTMLButtonElement>('settings');
 const exportBtn = get<HTMLButtonElement>('export');
+const compareBtn = get<HTMLButtonElement>('compare');
+const remember = setupComparison(compareBtn);
 const summary = get('summary');
 function reset() {
   latest = undefined;
@@ -117,6 +120,7 @@ start.onclick = async () => {
   controller = new AbortController();
   const signal = controller.signal;
   settings.disabled = true;
+  compareBtn.disabled = true;
   document.body.classList.add('busy');
   get('action').textContent = 'Stop test';
   start.firstElementChild?.replaceChildren(icon('stop'));
@@ -140,6 +144,7 @@ start.onclick = async () => {
       }),
     ]);
     latest = report(config, [dns, https, ...rtc], 'browser');
+    remember(latest);
     const { passed, warnings, failed, skipped } = latest.summary;
     summary.textContent = [
       passed + ' passed',
@@ -162,6 +167,7 @@ start.onclick = async () => {
   } finally {
     controller = undefined;
     settings.disabled = false;
+    compareBtn.disabled = false;
     document.body.classList.remove('busy');
     get('action').textContent = 'Run again';
     start.firstElementChild?.replaceChildren(icon('play'));

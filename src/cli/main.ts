@@ -10,6 +10,7 @@ import {
   type Result,
 } from '../shared/model';
 import { network } from './network';
+import { compareFiles } from './compare';
 declare global {
   interface Window {
     probe: (config: Config) => Promise<Result[]>;
@@ -17,6 +18,7 @@ declare global {
 }
 
 const help = `Usage: rtc-doctor [options]
+       rtc-doctor compare A.json B.json [--json]
 
   --target HOST    DNS and HTTPS hostname (example.com)
   --stun URI       STUN server (stun:stun.l.google.com:19302)
@@ -41,6 +43,7 @@ async function probe(config: Config) {
   }
 }
 async function main() {
+  if (process.argv[2] === 'compare') return compareFiles(process.argv.slice(3));
   let values;
   try {
     ({ values } = parseArgs({

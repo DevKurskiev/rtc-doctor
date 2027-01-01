@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { Buffer } from 'node:buffer';
 import { readFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 import { listen } from './serve.mjs';
@@ -57,6 +58,37 @@ try {
   assert.ok(['pass', 'warn'].includes(data.results[4].status));
   assert.equal(data.results[5].metrics?.audioSignal, 'detected');
   for (const result of data.results.slice(5)) assert.ok(result.metrics?.packets > 0);
+  await page.keyboard.press('Escape');
+  await page.click('#compare');
+  const file = (value) => ({
+    name: 'test.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from(JSON.stringify(value)),
+  });
+  await page.setInputFiles('#fileA', file({ version: 0 }));
+  await page.waitForSelector('#metaA.invalid');
+  assert.equal(await page.locator('#comparison table').count(), 0);
+  const baseline = globalThis.structuredClone(data);
+  baseline.results[2].status = 'pass';
+  baseline.results[5].metrics.lossPct = 3;
+  baseline.results[5].status = 'warn';
+  await page.setInputFiles('#fileA', file(baseline));
+  await page.setInputFiles('#fileB', file(data));
+  await page.waitForSelector('#comparison tbody');
+  assert.equal(await page.locator('#comparison tbody').count(), 7);
+  assert.equal(await page.locator('[data-change=Worse]').first().textContent(), 'Worse');
+  await page.waitForSelector('#metaB:text("Imported")');
+  await shot('comparison');
+  await page.setViewportSize({ width: 375, height: 812 });
+  await shot('comparison-phone');
+  assert.ok(await page.locator('#comparison').evaluate((el) => el.scrollWidth <= el.clientWidth));
+  await page.keyboard.press('Escape');
+  await page.click('#start');
+  await page.waitForSelector('#export:enabled', { timeout: 35000 });
+  await page.click('#compare');
+  assert.match(await page.textContent('#metaA'), /Previous run/);
+  assert.match(await page.textContent('#metaB'), /Latest run/);
+  assert.equal(await page.locator('#comparison tbody').count(), 7);
   await page.keyboard.press('Escape');
   await page.click('#theme');
   await page.setViewportSize({ width: 375, height: 812 });

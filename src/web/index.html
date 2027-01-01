@@ -51,7 +51,10 @@
       <section class="results">
         <div class="heading">
           <h2>Diagnostic checks</h2>
-          <button id="export" disabled><span data-icon="download"></span>Export report</button>
+          <div class="actions">
+            <button id="compare"><span data-icon="compare"></span>Compare reports</button>
+            <button id="export" disabled><span data-icon="download"></span>Export report</button>
+          </div>
         </div>
         <div id="checks"></div>
       </section>
@@ -64,6 +67,32 @@
         </p>
       </footer>
     </main>
+    <dialog id="comparison" aria-labelledby="comparisonTitle">
+      <div class="heading">
+        <h2 id="comparisonTitle">Compare reports</h2>
+        <button class="close" aria-label="Close comparison"><span data-icon="x"></span></button>
+      </div>
+      <p>
+        Run diagnostics twice in this tab or choose two exported JSON files. Files stay on this
+        device.
+      </p>
+      <div class="fields">
+        <div>
+          <label
+            >A · Baseline<input type="file" id="fileA" accept=".json,application/json"
+          /></label>
+          <p id="metaA" aria-live="polite"></p>
+        </div>
+        <div>
+          <label
+            >B · Comparison<input type="file" id="fileB" accept=".json,application/json"
+          /></label>
+          <p id="metaB" aria-live="polite"></p>
+        </div>
+      </div>
+      <button id="recent">Use recent runs</button>
+      <div id="comparisonResults"></div>
+    </dialog>
     <dialog id="options" aria-labelledby="configTitle">
       <form id="config" autocomplete="off">
         <div class="heading">
@@ -129,8 +158,8 @@
         predict the quality of a remote call.
       </p>
       <p>
-        RTC Doctor keeps the latest results in memory until you change settings, reload or run
-        again.
+        RTC Doctor keeps the last two completed runs in this tab until you reload or close it.
+        Imported files are read locally and cleared when you close the comparison.
       </p>
     </dialog>
   </body>

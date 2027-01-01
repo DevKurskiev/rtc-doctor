@@ -1,4 +1,5 @@
 const paths: Record<string, string> = {
+  compare: 'M8 3v18M16 3v18M3 8h5M16 16h5M5 6 3 8l2 2M19 14l2 2-2 2',
   book: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
   moon: 'M20 15A9 9 0 0 1 9 3a9 9 0 1 0 11 12Z',
   play: 'M6 4v16l13-8Z',
